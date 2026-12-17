@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-solar: var(--font-solar), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-sans), -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #fcfbf8;
+  color: #161513;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: #161513;
+  color: #fcfbf8;
+}
